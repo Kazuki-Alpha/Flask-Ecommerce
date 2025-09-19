@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+
+{% block title %} About Us {% endblock %}
+
+{% block body %}
+
+<!-- Hero Section -->
+<section class="hero-section">
+  <div class="container">
+      <h1>About Us</h1>
+      <p class="lead">We are committed to providing the best shopping experience for our customers.</p>
+  </div>
+</section>
+
+<!-- Mission Section -->
+<section class="mission-section">
+  <div class="container">
+      <div class="row">
+          <div class="col-lg-6">
+              <h2>Our Mission</h2>
+              <p class="lead">Our mission is to deliver high-quality products at affordable prices while ensuring a seamless shopping experience for our customers. We strive to innovate and improve every day to meet the needs of our global community.</p>
+          </div>
+          <div class="col-lg-6">
+              <img src="../static/images/aboutUs.jpg" alt="Mission Image" class="img-fluid rounded">
+          </div>
+      </div>
+  </div>
+</section>
+
+<!-- Team Section -->
+<section class="team-section bg-light">
+  <div class="container">
+      <h2 class="text-center mb-5">Meet Our Team</h2>
+      <div class="row">
+          <div class="col-md-4 text-center">
+              <div class="team-member">
+                  <img src="../static/images/Jeff_Bezos.jpeg" alt="Team Member 1" style="height: 450px; width: 350px; border-radius: 30px;">
+                  <h4>John Doe</h4>
+                  <p>CEO & Founder</p>
+              </div>
+          </div>
+          <div class="col-md-4 text-center">
+              <div class="team-member">
+                  <img src="../static/images/Eddie_Wu2.png" alt="Team Member 2" style="height: 450px; width: 350px; border-radius: 30px;">
+                  <h4>Jane Smith</h4>
+                  <p>Chief Marketing Officer</p>
+              </div>
+          </div>
+          <div class="col-md-4 text-center">
+              <div class="team-member">
+                  <img src="../static/images/Jack_Ma.jpg" alt="Team Member 3" style="height: 450px; width: 350px; border-radius: 30px;">
+                  <h4>Jack Ma</h4>
+                  <p>Head of Operations</p>
+              </div>
+          </div>
+      </div>
+  </div>
+</section>
+
+{% endblock %}

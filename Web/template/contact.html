@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+
+{% block title %} Contact Us {% endblock %}
+
+{% block body %}
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p class="lead">We're here to help! Reach out to us for any questions or concerns.</p>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 offset-lg-3">
+                    <h2 class="text-center mb-4">Send Us a Message</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Your Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Your Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Your Message</label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="Enter your message" required></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="contact-info">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 text-center">
+                    <h3>Address</h3>
+                    <p>123 E-Commerce Street</p>
+                    <p>City, State, ZIP Code</p>
+                    <p>Country</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <h3>Phone</h3>
+                    <p>+1 (123) 456-7890</p>
+                    <p>+1 (987) 654-3210</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <h3>Email</h3>
+                    <p>support@ecommerce.com</p>
+                    <p>sales@ecommerce.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock %}
